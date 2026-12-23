@@ -31,17 +31,26 @@
   <p class="updated">Last updated: December 23, 2026</p>
 
   <h2>Who we are</h2>
-  <p>Hearth ("we", "the app") is a bill-splitting app operated by George Sanchez.
+  <p>Hearth ("we", "the app") is an app for tracking and splitting bills, operated by George Sanchez.
      Contact: <a href="mailto:hearthappsupport@gmail.com">hearthappsupport@gmail.com</a>.</p>
 
   <h2>What we collect</h2>
   <ul>
-    <li><strong>Account info:</strong> your name and email address, via Sign in with Apple or Google Sign-In.</li>
+    <li><strong>Account info:</strong> your name and email address, via Sign in with Apple or Google Sign-In. You can also use Hearth as a guest without giving us either.</li>
     <li><strong>Profile:</strong> an optional photo and bio you choose to add.</li>
-    <li><strong>App content:</strong> groups, bills, payment records, and comments you create. Visible to members of your groups.</li>
+    <li><strong>App content:</strong> groups (called Spaces in the app), bills, notes, payment records, and comments you create. Visible to members of your groups.</li>
     <li><strong>Payment handles:</strong> optional Venmo, Cash App, PayPal, Zelle, or Apple Cash usernames you add so housemates can pay you. We never collect card numbers, bank credentials, or process payments — payments happen in third-party apps.</li>
     <li><strong>Push token:</strong> a device token so we can deliver bill reminders.</li>
     <li><strong>Usage analytics:</strong> anonymized feature-usage signals via TelemetryDeck (no advertising identifiers, no fingerprinting). Crash reports via Firebase Crashlytics.</li>
+  </ul>
+
+  <h2>What stays on your device or with Apple</h2>
+  <ul>
+    <li><strong>Scanning a bill:</strong> the text is read on your device. We don't upload or keep the picture, only the details you save.</li>
+    <li><strong>Ask Hearth:</strong> your questions are answered on your device by Apple Intelligence.</li>
+    <li><strong>Apple Calendar:</strong> if you turn it on for a bill, Hearth adds the due date to your calendar. We don't collect your other events.</li>
+    <li><strong>iCloud backup:</strong> if you use it, the backup is saved in your own iCloud, where we can't see it.</li>
+    <li><strong>Face ID:</strong> if you lock the app, iOS does the check. We never receive your face data.</li>
   </ul>
 
   <h2>What we don't do</h2>
@@ -58,9 +67,11 @@
   <p>Bill and group data is shared with members of groups you join. We share data with service providers only as needed to run the app: Google Firebase (storage, authentication, push), TelemetryDeck (anonymized analytics), and Logo.dev (company logos).</p>
   <p><strong>Company logos:</strong> to show a logo on a bill, the app asks <a href="https://www.logo.dev">Logo.dev</a> for it using the company's name or web address. If you use Find Logo, it looks up the bill's name or what you type. As with any web request, Logo.dev can see your IP address. We never send it amounts, due dates, or your account details. You can use a plain icon instead for any bill.</p>
 
+  <p><strong>Paying someone:</strong> if you choose to pay with Venmo, Cash App, or PayPal, Hearth opens that service with the person's username and the amount filled in. Venmo also gets a short note.</p>
+
   <h2>Your choices</h2>
   <ul>
-    <li><strong>Delete your account</strong> any time in Settings → Delete Account. This removes your profile, leaves your groups, and deletes your authentication record.</li>
+    <li><strong>Delete your account</strong> any time in Settings → Delete Account. This removes your profile, deletes groups only you are in along with their bills, takes you out of shared groups, and deletes your authentication record. Bills you shared stay for the other members. An iCloud backup stays in your iCloud until you delete it.</li>
     <li><strong>Notifications</strong> can be disabled in iOS Settings.</li>
   </ul>
 
